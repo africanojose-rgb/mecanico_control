@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Montserrat", sans-serif;
+
+  --color-background: #0b1326;
+  --color-surface: #0b1326;
+  --color-surface-dim: #0b1326;
+  --color-surface-bright: #31394d;
+  --color-surface-container-lowest: #060e20;
+  --color-surface-container-low: #131b2e;
+  --color-surface-container: #171f33;
+  --color-surface-container-high: #222a3d;
+  --color-surface-container-highest: #2d3449;
+
+  --color-primary: #ffb59e;
+  --color-primary-container: #ff571a;
+  --color-on-primary-container: #521300;
+  --color-on-surface: #dae2fd;
+  --color-on-surface-variant: #e6beb2;
+  --color-outline: #ad897e;
+  --color-outline-variant: #5c4037;
+
+  --color-secondary-container: #39485a;
+  --color-on-secondary-container: #a7b6cc;
+  
+  --color-tertiary: #bcc7de;
+  --color-tertiary-container: #8691a7;
+  
+  --radius-xl: 0.75rem;
+  --radius-touch: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+}
+
+.metallic-border {
+  border-top: 1px solid #334155;
+}
+
+.status-bar-orange { border-left: 4px solid #ff571a; }
+.status-bar-green { border-left: 4px solid #4ade80; }
+.status-bar-red { border-left: 4px solid #f87171; }
+
+/* Custom Scrollbar for the Industrial Look */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0b1326; }
+::-webkit-scrollbar-thumb { background: #2d3449; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #ff571a; }
